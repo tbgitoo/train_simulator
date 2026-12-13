@@ -1,0 +1,32 @@
+Train Simulator - OGRE-Next Migration Plan
+==========================================
+
+Goal: Port the OGRE 1.7 train simulator to OGRE-Next 3.0
+IDE: Code::Blocks (Windows)
+
+1. Keep the original GitHub repository unchanged.
+2. Rename the current project folder as a backup.
+3. Create a clean project using the OGRE-Next wizard.
+4. Build and run the wizard's default application.
+5. Commit the working baseline to Git.
+
+Migration stages:
+6. Examine Rail.h and Rail.cpp and their dependencies.
+7. Port basic railway geometry. Build, run, verify.
+8. Port curved tracks. Build, run, verify.
+9. Port train geometry and positioning. Build, run, verify.
+10. Port train movement. Build, run, verify.
+11. Port terrain and camera controls. Build, run, verify.
+12. Port interactive railway editing. Build, run, verify.
+13. Replace the legacy Hikari interface.
+14. Integrate remaining resources and visual effects.
+15. Test the complete simulator.
+
+Rules:
+- Import only the files needed for the current stage.
+- Adapt OGRE 1.x APIs to OGRE-Next before compiling.
+- Preserve the working OGRE-Next initialization.
+- Never compile unported legacy source files.
+- Every stage must build, run, and pass visual checks.
+- Commit each successful stage; revert failed experiments.
+- Do not proceed until the current stage passes.
